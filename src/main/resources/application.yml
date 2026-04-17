@@ -1,0 +1,5 @@
+
+pubg:
+  api:
+    key: "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJqdGkiOiI1MjQ4MzBkMC0xMDJlLTAxM2YtMDgwNy00ZTYwYTFlNzFjYWEiLCJpc3MiOiJnYW1lbG9ja2VyIiwiaWF0IjoxNzc1MDcxNDY2LCJwdWIiOiJibHVlaG9sZSIsInRpdGxlIjoicHViZyIsImFwcCI6InNuaXBlcmRldGVjdG9yIn0.3FfV3BlUwWy-NcBKdIZVXiu4UTOyFXCQ0iE0IzeXjvE"
+    base-url: "https://api.pubg.com/shards/steam"
